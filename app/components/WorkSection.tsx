@@ -31,7 +31,7 @@ export function WorkSection() {
         <div className="section-head reveal">
           <div>
             <div className="section-kicker">01 / Selected Work</div>
-            <h2>Things I've built.</h2>
+            <h2>My Past Work.</h2>
           </div>
           <div className="section-note">
             A selection of websites and digital products spanning
